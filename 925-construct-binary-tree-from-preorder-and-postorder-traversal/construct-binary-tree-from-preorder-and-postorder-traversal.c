@@ -1,11 +1,3 @@
-/**
- * Definition for a binary tree node.
- * struct TreeNode {
- *     int val;
- *     struct TreeNode *left;
- *     struct TreeNode *right;
- * };
- */
 int i, j;
 
 struct TreeNode* build(int* pre, int* post) {
